@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Banner LinkedIn — Víctor Martínez</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500;600&family=Inter:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            width: 1584px;
+            height: 396px;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background: #0b0f14;
+            font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: #e6edf3;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .banner {
+            position: relative;
+            width: 1584px;
+            height: 396px;
+            overflow: hidden;
+            background: #0b0f14;
+        }
+
+        .bg-grid {
+            position: absolute;
+            inset: 0;
+            background-image: radial-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+            background-size: 28px 28px;
+            mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.12) 0%, rgba(0, 0, 0, 0.8) 32%, rgba(0, 0, 0, 0.92) 100%);
+            pointer-events: none;
+        }
+
+        .bg-glow-left {
+            position: absolute;
+            inset: 0;
+            background: radial-gradient(circle at 42% 52%, rgba(59, 130, 246, 0.08), transparent 44%);
+            pointer-events: none;
+        }
+
+        /* Main block clear of bottom-left avatar safe zone (x:0..395, y:165..396) */
+        .main-block {
+            position: absolute;
+            left: 415px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 6;
+        }
+
+        .accent-rule {
+            width: 44px;
+            height: 3px;
+            background: #7cc4fa;
+            margin-bottom: 16px;
+        }
+
+        .main-title {
+            font-size: 60px;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: -0.03em;
+            line-height: 1.06;
+            margin-bottom: 12px;
+        }
+
+        .main-subtitle {
+            font-size: 23px;
+            font-weight: 600;
+            color: #7cc4fa;
+            letter-spacing: -0.01em;
+            line-height: 1.28;
+            margin-bottom: 24px;
+        }
+
+        .tech-line {
+            font-family: 'Fira Code', 'Cascadia Code', 'Consolas', monospace;
+            font-size: 18px;
+            font-weight: 500;
+            color: #f0f6fc;
+            white-space: nowrap;
+        }
+
+        .tech-sep {
+            color: #64748b;
+            margin: 0 11px;
+        }
+
+        .cert-line {
+            margin-top: 22px;
+            padding-left: 14px;
+            border-left: 3px solid #7cc4fa;
+            font-family: 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+            font-size: 18px;
+            font-weight: 600;
+            letter-spacing: 0.015em;
+            color: #f8fafc;
+            line-height: 1.3;
+        }
+
+        /* Right-side layered overlapping collage of official AWS icons */
+        .aws-collage {
+            position: absolute;
+            right: -25px;
+            top: 0;
+            width: 700px;
+            height: 396px;
+            overflow: hidden;
+            z-index: 2;
+            -webkit-mask-image:
+                linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.35) 18%, rgba(0, 0, 0, 0.92) 48%, #000 100%);
+            mask-image:
+                linear-gradient(90deg, transparent 0%, rgba(0, 0, 0, 0.35) 18%, rgba(0, 0, 0, 0.92) 48%, #000 100%);
+        }
+
+        .tile {
+            position: absolute;
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            background: #111720;
+        }
+
+        .tile img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        .tile::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.03) 38%, rgba(11, 15, 20, 0.28) 100%);
+            pointer-events: none;
+        }
+
+        /* Depth Plane 1: large diffused background icons */
+        .tile--back {
+            z-index: 1;
+            filter: blur(2.2px) saturate(0.6);
+            box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Depth Plane 2: translucent mid-layer tiles */
+        .tile--mid {
+            z-index: 2;
+            filter: saturate(0.78);
+            box-shadow: 0 18px 38px rgba(0, 0, 0, 0.68);
+        }
+
+        /* Depth Plane 3: crisp foreground focal tiles */
+        .tile--front {
+            z-index: 3;
+            filter: saturate(0.92);
+            border-color: rgba(255, 255, 255, 0.22);
+            box-shadow: 0 24px 50px rgba(0, 0, 0, 0.82);
+        }
+
+        /* Atmospheric vignette + unifying dark-blue glaze over the collage (no opaque edge) */
+        .collage-veil {
+            position: absolute;
+            inset: 0;
+            z-index: 4;
+            pointer-events: none;
+            background:
+                linear-gradient(180deg, rgba(11, 15, 20, 0.45) 0%, transparent 24%, transparent 76%, rgba(11, 15, 20, 0.52) 100%),
+                radial-gradient(circle at 65% 48%, rgba(59, 130, 246, 0.14), rgba(11, 15, 20, 0.28) 78%);
+        }
+    </style>
+</head>
+<body>
+    <div class="banner">
+        <div class="bg-grid"></div>
+        <div class="bg-glow-left"></div>
+
+        <main class="main-block">
+            <div class="accent-rule"></div>
+            <h1 class="main-title">Junior Cloud Engineer</h1>
+            <p class="main-subtitle">AWS · Serverless · FinOps · IaC · Applied AI</p>
+            <p class="tech-line">
+                VPC<span class="tech-sep">|</span>IAM<span class="tech-sep">|</span>Lambda<span class="tech-sep">|</span>S3<span class="tech-sep">|</span>RDS<span class="tech-sep">|</span>Python<span class="tech-sep">|</span>IaC
+            </p>
+            <p class="cert-line">AWS Certified Cloud Practitioner</p>
+        </main>
+
+        <div class="aws-collage" aria-hidden="true">
+            <!-- Plane 1: Back atmospheric layer -->
+            <div class="tile tile--back" style="left: 70px; top: -22px; width: 122px; height: 122px; opacity: 0.22; transform: rotate(-11deg);">
+                <img src="../assets/icons/CloudWatch.svg" alt="">
+            </div>
+            <div class="tile tile--back" style="left: 268px; top: 282px; width: 128px; height: 128px; opacity: 0.22; transform: rotate(9deg);">
+                <img src="../assets/icons/Systems Manager.svg" alt="">
+            </div>
+            <div class="tile tile--back" style="left: 510px; top: -26px; width: 124px; height: 124px; opacity: 0.24; transform: rotate(12deg);">
+                <img src="../assets/icons/DynamoDB.svg" alt="">
+            </div>
+            <div class="tile tile--back" style="left: 530px; top: 268px; width: 120px; height: 120px; opacity: 0.24; transform: rotate(-9deg);">
+                <img src="../assets/icons/EventBridge.svg" alt="">
+            </div>
+
+            <!-- Plane 2: Mid translucent overlapping layer -->
+            <div class="tile tile--mid" style="left: 124px; top: 206px; width: 92px; height: 92px; opacity: 0.52; transform: rotate(-8deg);">
+                <img src="../assets/icons/IAM Identity Center.svg" alt="">
+            </div>
+            <div class="tile tile--mid" style="left: 238px; top: 34px; width: 90px; height: 90px; opacity: 0.58; transform: rotate(7deg);">
+                <img src="../assets/icons/SQS.svg" alt="">
+            </div>
+            <div class="tile tile--mid" style="left: 422px; top: 204px; width: 96px; height: 96px; opacity: 0.62; transform: rotate(8deg);">
+                <img src="../assets/icons/RDS.svg" alt="">
+            </div>
+            <div class="tile tile--mid" style="left: 506px; top: 82px; width: 92px; height: 92px; opacity: 0.66; transform: rotate(-7deg);">
+                <img src="../assets/icons/EC2.svg" alt="">
+            </div>
+
+            <!-- Plane 3: Front focal overlapping layer -->
+            <div class="tile tile--front" style="left: 196px; top: 120px; width: 102px; height: 102px; opacity: 0.88; transform: rotate(-5deg);">
+                <img src="../assets/icons/Virtual Private Cloud.svg" alt="">
+            </div>
+            <div class="tile tile--front" style="left: 284px; top: 156px; width: 108px; height: 108px; opacity: 0.94; transform: rotate(4deg);">
+                <img src="../assets/icons/Lambda.svg" alt="">
+            </div>
+            <div class="tile tile--front" style="left: 374px; top: 84px; width: 98px; height: 98px; opacity: 0.90; transform: rotate(-4deg);">
+                <img src="../assets/icons/Simple Storage Service.svg" alt="">
+            </div>
+
+            <div class="collage-veil"></div>
+        </div>
+    </div>
+</body>
+</html>
