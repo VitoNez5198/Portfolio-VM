@@ -30,5 +30,5 @@ Portafolio personal orientado a **Junior Cloud Engineer | AWS, FinOps & Applied 
 ## Contacto
 
 * **Email:** developer.victorms@gmail.com
-* **LinkedIn:** [victor-ms-dev](https://www.linkedin.com/in/victor-ms-dev/)
+* **LinkedIn:** [victor-martinez-santibanez](https://www.linkedin.com/in/victor-martinez-santibanez/)
 * **GitHub:** [VitoNez5198](https://github.com/VitoNez5198)
