@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CV - Víctor Martínez Santibáñez</title>
+    <style>
+        @page {
+            size: letter;
+            margin: 0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+            color: #1e293b;
+            background: #ffffff;
+            width: 8.5in;
+            margin: 0 auto;
+            padding: 0.42in 0.5in;
+            font-size: 9pt;
+            line-height: 1.32;
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+
+        a {
+            color: #1d4ed8;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 8px;
+        }
+
+        .header h1 {
+            font-size: 18pt;
+            font-weight: 700;
+            color: #1e3a5f;
+            letter-spacing: -0.02em;
+            line-height: 1.15;
+        }
+
+        .header .subtitle {
+            font-size: 10pt;
+            font-weight: 600;
+            color: #334155;
+            margin-top: 2px;
+        }
+
+        .contact-line {
+            font-size: 8.4pt;
+            color: #475569;
+            margin-top: 4px;
+        }
+
+        .contact-line span.sep {
+            color: #94a3b8;
+            margin: 0 5px;
+        }
+
+        .section {
+            margin-top: 8px;
+        }
+
+        .section-title {
+            font-size: 10pt;
+            font-weight: 700;
+            color: #1e3a5f;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            border-bottom: 1.2px solid #1e3a5f;
+            padding-bottom: 2px;
+            margin-bottom: 5px;
+        }
+
+        .summary {
+            font-size: 8.8pt;
+            color: #1e293b;
+            text-align: left;
+        }
+
+        .row-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 8px;
+            margin-bottom: 2.5px;
+            font-size: 8.7pt;
+        }
+
+        .row-left {
+            flex: 1;
+        }
+
+        .row-right {
+            color: #475569;
+            font-size: 8.3pt;
+            white-space: nowrap;
+        }
+
+        .entry {
+            margin-bottom: 6px;
+        }
+
+        .entry:last-child {
+            margin-bottom: 0;
+        }
+
+        .entry-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 8px;
+        }
+
+        .entry-title {
+            font-weight: 700;
+            font-size: 9pt;
+            color: #0f172a;
+        }
+
+        .entry-title a {
+            color: #0f172a;
+        }
+
+        .entry-title a:hover {
+            color: #1d4ed8;
+        }
+
+        .entry-meta {
+            font-size: 8.3pt;
+            color: #475569;
+            white-space: nowrap;
+        }
+
+        .entry-stack {
+            font-size: 8.2pt;
+            font-style: italic;
+            color: #1e3a5f;
+            margin-bottom: 2px;
+        }
+
+        ul {
+            padding-left: 15px;
+            margin-top: 1.5px;
+        }
+
+        li {
+            font-size: 8.6pt;
+            margin-bottom: 1.5px;
+            color: #1e293b;
+        }
+
+        li:last-child {
+            margin-bottom: 0;
+        }
+
+        .skills-list p {
+            font-size: 8.6pt;
+            margin-bottom: 2.5px;
+        }
+
+        .skills-list p:last-child {
+            margin-bottom: 0;
+        }
+
+        .muted {
+            color: #475569;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <h1>Víctor Martínez Santibáñez</h1>
+        <div class="subtitle">Junior Cloud Engineer | AWS Certified Cloud Practitioner</div>
+        <div class="contact-line">
+            <a href="mailto:developer.victorms@gmail.com">developer.victorms@gmail.com</a>
+            <span class="sep">|</span>
+            <span>+569 5749 0110</span>
+            <span class="sep">|</span>
+            <span>Región Metropolitana, Chile</span>
+            <span class="sep">|</span>
+            <a href="https://www.linkedin.com/in/victor-ms-dev/">LinkedIn</a>
+            <span class="sep">|</span>
+            <a href="https://vitonez5198.github.io/Portfolio-VM/">Portafolio</a>
+            <span class="sep">|</span>
+            <a href="https://github.com/VitoNez5198">GitHub</a>
+        </div>
+    </header>
+
+    <section class="section">
+        <h2 class="section-title">Perfil Profesional</h2>
+        <p class="summary">
+            Egresado de AWS Cloud re/Start (400 h) y certificado <strong>AWS Certified Cloud Practitioner</strong>, en preparación para <strong>AWS Solutions Architect – Associate (SAA-C03)</strong>. Enfocado en infraestructura y operación en AWS, arquitecturas serverless, gobierno de costos (<strong>FinOps</strong>), seguridad IAM y automatización operativa con Python y Bash. Estudiante de Ingeniería en Informática con experiencia previa en entornos industriales de alta exigencia y troubleshooting metódico bajo presión.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Certificaciones y Formación</h2>
+        <div class="row-item">
+            <div class="row-left">
+                <strong>AWS Certified Cloud Practitioner</strong> — Amazon Web Services · Activo ·
+                <a href="https://www.credly.com/badges/75acef33-fbf1-456f-aabf-6cf6de9362c0/public_url">Credly</a>
+            </div>
+            <div class="row-right">07/2026</div>
+        </div>
+        <div class="row-item">
+            <div class="row-left">
+                <strong>AWS Certified Solutions Architect – Associate (SAA-C03)</strong> — Amazon Web Services · En preparación
+            </div>
+            <div class="row-right">2026</div>
+        </div>
+        <div class="row-item">
+            <div class="row-left">
+                <strong>AWS Cloud re/Start (400 horas)</strong> — Generation Chile &amp; AWS · Redes, Linux, Seguridad, AWS Core ·
+                <a href="https://www.credly.com/badges/6efca6a7-a460-4600-8e1b-b12f6586b71e/public_url">Insignia</a>
+            </div>
+            <div class="row-right">04/2026 – 07/2026</div>
+        </div>
+        <div class="row-item">
+            <div class="row-left">
+                <strong>Ingeniería en Informática</strong> — Instituto Profesional AIEP, Santiago
+            </div>
+            <div class="row-right">2025 – Presente</div>
+        </div>
+        <div class="row-item">
+            <div class="row-left">
+                <strong>Curso Intensivo de Python</strong> — Google / Coursera
+            </div>
+            <div class="row-right">03/2025</div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Proyectos Cloud y Automatización</h2>
+
+        <div class="entry">
+            <div class="entry-head">
+                <div class="entry-title">
+                    <a href="https://github.com/VitoNez5198/mercado-publico-rag-aws">Mercado Público RAG en AWS</a>
+                </div>
+                <div class="entry-meta">
+                    <a href="https://github.com/VitoNez5198/mercado-publico-rag-aws">github.com/VitoNez5198/mercado-publico-rag-aws</a>
+                </div>
+            </div>
+            <div class="entry-stack">Amazon Bedrock, AWS Lambda, S3, SQS/DLQ, DynamoDB, AWS SAM, FinOps</div>
+            <ul>
+                <li>Diseñé un pipeline serverless event-driven (API Gateway, S3, SQS + DLQ, Lambda y DynamoDB) para auditar riesgos contractuales en licitaciones públicas chilenas (Ley 19.886) en menos de 45 segundos.</li>
+                <li>Integré inferencia gestionada con Amazon Bedrock y controles FinOps (AWS Budgets, TTL y lifecycle en S3), logrando costo fijo de $0 USD bajo Free Tier y despliegue reproducible con AWS SAM.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-head">
+                <div class="entry-title">
+                    <a href="https://github.com/VitoNez5198/aws-finops-auditor">AWS FinOps &amp; Resource Auditor</a>
+                </div>
+                <div class="entry-meta">
+                    <a href="https://github.com/VitoNez5198/aws-finops-auditor">github.com/VitoNez5198/aws-finops-auditor</a>
+                </div>
+            </div>
+            <div class="entry-stack">Terraform, EventBridge, AWS Lambda, Cost Explorer, GitHub Actions, Python</div>
+            <ul>
+                <li>Implementé un microservicio serverless de gobierno de nube que audita diariamente instancias EC2 sin etiquetas obligatorias y el gasto mensual en AWS, enviando alertas estructuradas vía webhook.</li>
+                <li>Automaticé infraestructura como código con Terraform y pruebas continuas en GitHub Actions operando bajo capa gratuita ($0 USD).</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-head">
+                <div class="entry-title">
+                    <a href="https://github.com/VitoNez5198/aws-serverless-postgres-api">API Serverless + RDS en AWS (Troubleshooting IAM Zero-Trust)</a>
+                </div>
+                <div class="entry-meta">
+                    <a href="https://github.com/VitoNez5198/aws-serverless-postgres-api">github.com/VitoNez5198/aws-serverless-postgres-api</a>
+                </div>
+            </div>
+            <div class="entry-stack">AWS Lambda, Amazon RDS PostgreSQL, VPC, IAM, EC2, Bash</div>
+            <ul>
+                <li>Desplegué una API serverless conectada a Amazon RDS PostgreSQL en un entorno IAM restrictivo, resolviendo incompatibilidades de runtime con empaquetado efímero en EC2 y exposición vía Lambda Function URLs.</li>
+                <li>Aseguré la conectividad a base de datos mediante VPC Security Groups (TCP 5432) y variables de entorno, sin exponer credenciales en el código fuente.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-head">
+                <div class="entry-title">
+                    <a href="https://github.com/VitoNez5198/Respaldo_Puerto_Bot">Bot de Automatización Logística</a>
+                </div>
+                <div class="entry-meta">
+                    <a href="https://github.com/VitoNez5198/Respaldo_Puerto_Bot">github.com/VitoNez5198/Respaldo_Puerto_Bot</a>
+                </div>
+            </div>
+            <div class="entry-stack">Python, Telegram API, Concurrencia, Regex</div>
+            <ul>
+                <li>Creé una herramienta de ingesta automatizada que redujo en un 90% el tiempo de registro documental y fotográfico de contenedores en entorno portuario.</li>
+                <li>Resolví condiciones de carrera en cargas simultáneas (threading.Lock y debounce) con validación Regex de códigos ISO y respaldo estructurado.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Experiencia Laboral</h2>
+
+        <div class="entry">
+            <div class="entry-head">
+                <div class="entry-title">Desarrollador Web Freelance <span class="muted">— MIFAEL Web Studio</span></div>
+                <div class="entry-meta">09/2025 – 12/2025</div>
+            </div>
+            <ul>
+                <li>Optimicé el rendimiento y velocidad de carga de sitios web en un 20% mediante depuración técnica y limpieza de activos.</li>
+                <li>Traduje requerimientos de negocio en entregables funcionales cumpliendo el 100% de los plazos bajo coordinación ágil.</li>
+            </ul>
+        </div>
+
+        <div class="entry">
+            <div class="entry-head">
+                <div class="entry-title">Operador de Maquinaria Industrial (CNC) <span class="muted">— Wintec S.A.</span></div>
+                <div class="entry-meta">05/2021 – 08/2025</div>
+            </div>
+            <ul>
+                <li>Lideré operación en picos de demanda manteniendo eficiencia sobre el 95% y resolviendo contingencias técnicas críticas para asegurar continuidad operativa.</li>
+                <li>Optimicé configuraciones técnicas de alta precisión reduciendo el desperdicio de material en un 10%.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">Habilidades Técnicas</h2>
+        <div class="skills-list">
+            <p><strong>AWS &amp; Redes:</strong> EC2, S3, VPC (subredes, IGW, Security Groups, Route Tables), IAM, RDS, Lambda, CloudWatch, CloudTrail, Systems Manager, SQS/DLQ, DynamoDB, EventBridge.</p>
+            <p><strong>IaC, FinOps &amp; IA:</strong> Terraform, AWS SAM, AWS Budgets, Cost Explorer, Gobierno/Etiquetado, Amazon Bedrock.</p>
+            <p><strong>Sistemas &amp; Automatización:</strong> Linux, Redes TCP/IP, Bash, Python, SQL, PostgreSQL, SQLite, Git, GitHub Actions.</p>
+            <p><strong>Idiomas:</strong> Español (nativo), Inglés (lectura técnica avanzada / conversación básica).</p>
+        </div>
+    </section>
+</body>
+
+</html>
